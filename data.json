@@ -1,0 +1,33 @@
+{
+  "application": "VEKTOR",
+  "societe": "SUPERGA BEAUTY",
+  "environnement": "Prototype local",
+  "date_mise_a_jour": "2026-03-13",
+  "kpis": {
+    "clients": 128,
+    "commandes": 34,
+    "stock_faible": 7
+  },
+  "produits": [
+    {
+      "reference": "SKU-001",
+      "nom": "Crème visage hydratante",
+      "stock": 52
+    },
+    {
+      "reference": "SKU-002",
+      "nom": "Sérum éclat",
+      "stock": 14
+    },
+    {
+      "reference": "SKU-003",
+      "nom": "Huile réparatrice",
+      "stock": 5
+    },
+    {
+      "reference": "SKU-004",
+      "nom": "Lotion tonique",
+      "stock": 0
+    }
+  ]
+}

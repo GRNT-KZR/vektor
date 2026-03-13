@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VEKTOR - Test ERP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Prototype interne</p>
+        <h1>VEKTOR</h1>
+        <p class="subtitle">
+          Test d’interface web locale pour compléter l’ERP.
+        </p>
+      </div>
+      <button id="loadBtn">Charger les données</button>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Informations générales</h2>
+        <div id="generalInfo" class="info-list">
+          <p>En attente de chargement…</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Indicateurs</h2>
+        <div id="kpis" class="kpi-grid">
+          <div class="kpi">
+            <span class="label">Clients</span>
+            <span class="value">-</span>
+          </div>
+          <div class="kpi">
+            <span class="label">Commandes</span>
+            <span class="value">-</span>
+          </div>
+          <div class="kpi">
+            <span class="label">Stock faible</span>
+            <span class="value">-</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card full">
+        <h2>Produits</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Référence</th>
+              <th>Nom</th>
+              <th>Stock</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody id="productsTable">
+            <tr>
+              <td colspan="4">Aucune donnée chargée.</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
